@@ -17,10 +17,6 @@
       "name": "Asia",
       "places": [
         {
-          "name": "China",
-          "id": "156"
-        },
-        {
           "name": "Hong Kong",
           "id": "344",
           "marker": [
