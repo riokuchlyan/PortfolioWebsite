@@ -46,9 +46,6 @@ export default function Page() {
           <a href={profile.resume} target="_blank" rel="noopener noreferrer" className="action-button action-primary">
             {home.actions.resume} <span aria-hidden="true">↗</span>
           </a>
-          <a href={profile.booking} target="_blank" rel="noopener noreferrer" className="action-button">
-            {home.actions.meeting} <span aria-hidden="true">↗</span>
-          </a>
           <div className={styles.socials}>
             <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className={styles.social} aria-label={home.actions.linkedin} title={home.actions.linkedin}>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">

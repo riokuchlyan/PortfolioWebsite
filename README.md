@@ -2,7 +2,7 @@
 
 Deployed at [riokuchlyan.com](https://riokuchlyan.com).
 
-A personal portfolio built with Next.js, with About at `/`, Experience at `/experience`, Travel at `/travel`, and Photography at `/photography`. Resume, meeting, LinkedIn, and email links are on the About page.
+A personal portfolio built with Next.js, with About at `/`, Experience at `/experience`, Travel at `/travel`, and Photography at `/photography`. Resume, LinkedIn, and email links are on the About page.
 
 ## Editing content
 
@@ -11,7 +11,7 @@ All page copy and personal content live in `data/`. Edit the JSON files; no comp
 | File | Content |
 | --- | --- |
 | `data/home.json` | University line, homepage paragraphs (first is the lead paragraph), inline links, and button labels. Each paragraph is an array of text and `{ "text", "href" }` link objects. |
-| `data/profile.json` | Name, location, contact and booking links, resume path, portrait path/alt text/dimensions, and profile metadata. |
+| `data/profile.json` | Name, location, contact links, resume path, portrait path/alt text/dimensions, and profile metadata. |
 | `data/experience.json` | Page heading, resume link label, and entries in display order. Each entry has an organization, role/school subtitle, date/category label, supporting details, and logo. Use `null` for a logo to display a text wordmark. |
 | `data/photography.json` | Photography heading, description, and gallery control labels. |
 | `data/travel.json` | Travel heading/subtitle, SEO description, visited places grouped by continent, map IDs/markers, globe instructions, controls, and status messages. Visited-place names also appear in globe tooltips. |
